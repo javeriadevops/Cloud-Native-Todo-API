@@ -77,5 +77,5 @@ the Docker image and pushes it to Docker Hub. Add these repo secrets first:
 - `postgres-deployment.yaml` uses `emptyDir` for storage, so data doesn't
   persist across pod restarts. Swap in a PersistentVolumeClaim for real use.
 - `secret.yaml` has demo base64 values checked in for convenience — in a real
-  project, create secrets with `kubectl create secret` instead of committing them.
+  project, create secrets with `kubectl create secret` instead of committing themm.
 - A Helm chart wrapping these manifests is a natural next addition.
